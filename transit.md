@@ -355,7 +355,7 @@ they can use the "raw" TCP stream built by Wormhole without the encrypted record
 ### Nonces
 
 Each message contains a 24 bytes long nonce. The first nonce is all zeroes and is
-incremented little endian for each record. As sender and receiver use different keys,
+incremented big endian for each record. As sender and receiver use different keys,
 both sides have their own nonce.
 
 For each received record, the nonce must be checked to be equal to the expected value,
